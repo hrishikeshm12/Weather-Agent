@@ -1,4 +1,6 @@
-# AI Builder Project: Agentic Weather Assistant
+# Agentic Weather Assistant
+
+<img width="820" height="730" alt="weather" src="https://github.com/user-attachments/assets/2706a30a-2036-4e84-89a3-e07a7667fa40" />
 
 An end-to-end agentic application that combines OpenWeather API integration, an MCP Server wrapper, and Claude AI with native tool use for intelligent weather insights.
 
